@@ -722,7 +722,7 @@ export default function App() {
   const back = () => setStep(s => Math.max(s-1, 0));
 
   const submit = async () => {
-    await fetch("http://localhost:5678/webhook/buisness-info", {
+    await fetch("https://reformist-sinner-smoky.ngrok-free.dev", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
